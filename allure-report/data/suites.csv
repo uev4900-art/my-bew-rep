@@ -1,0 +1,2 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Wed Feb 11 16:31:09 IST 2026","Wed Feb 11 16:31:18 IST 2026","8511","chromium","read.spec.ts","","","","Play Wright Locator By Text","טסט זה בודק את תהליך הלוגין מקצה לקצה"
